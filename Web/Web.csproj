@@ -1,0 +1,4 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web"><PropertyGroup><TargetFramework>net10.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable>  <UserSecretsId>e6cb3daa-7464-4b52-91e9-de31aea21d94</UserSecretsId>
+  </PropertyGroup><ItemGroup><ProjectReference Include="../Core/Core.csproj" /></ItemGroup><ItemGroup>
+  <PackageReference Include="Npgsql.EntityFrameworkCore.PostgreSQL" Version="10.0.0" />
+</ItemGroup></Project>
